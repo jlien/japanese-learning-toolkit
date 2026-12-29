@@ -57,6 +57,7 @@ Free browser tools that read Japanese you meet on a trip. Paste text, get an ans
 ## Reading practice
 
 - [NHK News Web Easy](https://www3.nhk.or.jp/news/easy/) - current news with furigana and simpler wording
+- [JLPT Read](https://jlptread.com/words/furigana) - free no-login Japanese study tools (furigana converter, printable kana/kanji PDF worksheets, typing practice, KanjiVG stroke order) plus N5–N1 graded reading with audio
 - [Satori Reader](https://satorireader.com/) (paid) - graded stories with audio and per-word explanations
 
 ## Everyday situations
